@@ -1,4 +1,5 @@
 Comprehensive Sales Report Dashboard 📈
+
 Overview
 This repository contains a dynamic Power BI project (Sales Report.pbix) developed to analyze and visualize enterprise sales data. The dashboard provides an intuitive interface for stakeholders to track Key Performance Indicators (KPIs), monitor sales trends, and discover actionable insights for business growth.
 
